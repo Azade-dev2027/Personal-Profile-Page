@@ -1,0 +1,51 @@
+div{
+    width: 100%;
+    background-color: rgb(50, 176, 201);
+    border-radius: 10px;
+    color: rgb(127, 24, 39);
+    text-align: center;
+    padding: 10px; 
+    border: 2px solid rgb(21, 5, 7);
+}
+img{
+    width: 180px;
+    border-radius: 100px;
+    display: block;
+    margin: 0 auto 
+}
+p{
+   text-align: center;
+   color:navy;
+   font-weight: bold;  
+   font-size: 18px;
+   display: block;
+   margin: 0 auto 
+}
+
+h{
+   text-align: center;
+   color:navy;
+   font-weight: bold;  
+   font-size: 30px;
+   display: block;
+   margin: 0 auto  
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    border-radius: 10px;
+    border: 2px solid rgb(171, 25, 42);
+    background-color: rgb(165, 171, 172);
+}
+.div2 {
+    background-color: pink;
+}
+
+.div3 {
+    background-color: lightgreen;
+}
+
+.div4 {
+    background-color: lightyellow;
+}
